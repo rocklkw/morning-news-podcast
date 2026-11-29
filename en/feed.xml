@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sat, 28 Nov 2026 07:23:02 -0800</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 18:58:21 -0800</lastBuildDate>
+  <item>
+   <title>Special: The Wrigley Family and Catalina Island</title>
+   <description>A special episode about the Wrigley family and Catalina Island: William Wrigley&#x27;s rise in chewing gum, the 1919 purchase from the Bannings, the Casino, Cubs spring training, and the later transfer of most of the island to the Conservancy.</description>
+   <itunes:summary>A special episode about the Wrigley family and Catalina Island: William Wrigley&#x27;s rise in chewing gum, the 1919 purchase from the Bannings, the Casino, Cubs spring training, and the later transfer of most of the island to the Conservancy.</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/wrigley-family.mp3" length="3330576" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-special-wrigley-family</guid>
+   <pubDate>Sat, 28 Nov 2026 18:57:00 -0800</pubDate>
+   <itunes:duration>00:09:15</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Saturday, Nov 28, 2026</title>
    <description>East Coast storm cleanup and the Macy’s parade, Wall Street’s AI rebound and Black Friday sales, Iran blockade tensions, Ukraine’s Black Sea ceasefire offer, New Zealand deadlock, and Spain’s election</description>

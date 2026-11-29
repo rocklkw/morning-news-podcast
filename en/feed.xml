@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sat, 28 Nov 2026 18:58:21 -0800</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 07:23:19 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Sunday, Nov 29, 2026</title>
+   <description>Spain votes, Taiwan local election results, Iran and Hormuz tensions, Houthi missiles at Riyadh, Ukraine drone strikes, storm cleanup and a record Cyber Monday ahead</description>
+   <itunes:summary>Spain votes, Taiwan local election results, Iran and Hormuz tensions, Houthi missiles at Riyadh, Ukraine drone strikes, storm cleanup and a record Cyber Monday ahead</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-11-29.mp3" length="3268800" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-11-29</guid>
+   <pubDate>Sun, 29 Nov 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:09:04</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Special: The Wrigley Family and Catalina Island</title>
    <description>A special episode about the Wrigley family and Catalina Island: William Wrigley&#x27;s rise in chewing gum, the 1919 purchase from the Bannings, the Casino, Cubs spring training, and the later transfer of most of the island to the Conservancy.</description>

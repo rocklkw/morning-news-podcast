@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sun, 29 Nov 2026 07:23:11 -0800</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 07:19:47 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-11-30（星期一）</title>
+   <description>西班牙右派大勝、荷姆茲海峽水雷、黃仁勳上國會、台灣選後驗票與台股大漲、維州新州長、OpenAI 告蘋果</description>
+   <itunes:summary>西班牙右派大勝、荷姆茲海峽水雷、黃仁勳上國會、台灣選後驗票與台股大漲、維州新州長、OpenAI 告蘋果</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-11-30.mp3" length="5233680" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-11-30</guid>
+   <pubDate>Mon, 30 Nov 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:14:32</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-11-29（星期日）</title>
    <description>南加州規模5地震、沙胡衝突升溫、台灣九合一與非核公投、維州變天、美股反彈、OpenAI反告蘋果</description>

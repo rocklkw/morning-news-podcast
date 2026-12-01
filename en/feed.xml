@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Mon, 30 Nov 2026 07:30:21 -0800</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 07:25:41 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Tuesday, Dec 1, 2026</title>
+   <description>SoCal flash-flood storm, Fort Hood execution halted, Senate Democrats pick a leader, Kim in Beijing, Hormuz tensions, record Cyber Monday</description>
+   <itunes:summary>SoCal flash-flood storm, Fort Hood execution halted, Senate Democrats pick a leader, Kim in Beijing, Hormuz tensions, record Cyber Monday</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-01.mp3" length="3461328" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-01</guid>
+   <pubDate>Tue, 01 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:09:36</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Monday, Nov 30, 2026</title>
    <description>Spain shifts right as Sánchez steps down, Hormuz mine claims, Gaza stabilization force, Alaska quake, Duterte trial, Cyber Monday</description>

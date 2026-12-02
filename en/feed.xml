@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Tue, 01 Dec 2026 07:25:41 -0800</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 07:41:24 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Wednesday, Dec 2, 2026</title>
+   <description>Warren Buffett dies at 96, SoCal storm cleanup, Schumer keeps Senate Democratic leadership, Eisenkot nears new Israeli government, Kim Jong Un in Beijing, and AI stocks rally</description>
+   <itunes:summary>Warren Buffett dies at 96, SoCal storm cleanup, Schumer keeps Senate Democratic leadership, Eisenkot nears new Israeli government, Kim Jong Un in Beijing, and AI stocks rally</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-02.mp3" length="3322368" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-02</guid>
+   <pubDate>Wed, 02 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:09:13</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Tuesday, Dec 1, 2026</title>
    <description>SoCal flash-flood storm, Fort Hood execution halted, Senate Democrats pick a leader, Kim in Beijing, Hormuz tensions, record Cyber Monday</description>

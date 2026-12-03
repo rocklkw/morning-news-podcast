@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Wed, 02 Dec 2026 07:41:24 -0800</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 07:24:16 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Thursday, Dec 3, 2026</title>
+   <description>Nvidia CEO Jensen Huang faces the Senate, Supreme Court weighs AR-15 bans, Kyiv strikes, Hormuz mines, and a record El Nino</description>
+   <itunes:summary>Nvidia CEO Jensen Huang faces the Senate, Supreme Court weighs AR-15 bans, Kyiv strikes, Hormuz mines, and a record El Nino</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-03.mp3" length="3338064" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-03</guid>
+   <pubDate>Thu, 03 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:09:16</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Wednesday, Dec 2, 2026</title>
    <description>Warren Buffett dies at 96, SoCal storm cleanup, Schumer keeps Senate Democratic leadership, Eisenkot nears new Israeli government, Kim Jong Un in Beijing, and AI stocks rally</description>

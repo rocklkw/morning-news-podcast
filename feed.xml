@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Wed, 02 Dec 2026 07:23:07 -0800</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 07:28:43 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-03（星期四）</title>
+   <description>荷莫茲油輪觸雷、黃仁勳參院作證、台灣選後效應、澳洲熱浪與經濟放緩、美股漲跌互見、亞馬遜開放模型</description>
+   <itunes:summary>荷莫茲油輪觸雷、黃仁勳參院作證、台灣選後效應、澳洲熱浪與經濟放緩、美股漲跌互見、亞馬遜開放模型</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-03.mp3" length="6815808" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-03</guid>
+   <pubDate>Thu, 03 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:18:55</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-02（星期三）</title>
    <description>巴菲特辭世、荷莫茲海峽油價大漲、黃仁勳國會作證、台灣核能公投通過、維州綠黨成反對黨、亞馬遜發表 Ergo 模型</description>

@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Fri, 04 Dec 2026 07:23:38 -0800</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 07:31:43 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Saturday, Dec 5, 2026</title>
+   <description>F-16 down near Hormuz, Iran sets seven conditions, Bolton sentenced, Nvidia filing delay and AI sell-off</description>
+   <itunes:summary>F-16 down near Hormuz, Iran sets seven conditions, Bolton sentenced, Nvidia filing delay and AI sell-off</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-05.mp3" length="3683088" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-05</guid>
+   <pubDate>Sat, 05 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:10:13</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Friday, Dec 4, 2026</title>
    <description>Surprise November job losses, Jensen Huang grilled by senators, Trump memorial arch blocked again, tanker mines in Hormuz, and Russia strikes Kyiv</description>

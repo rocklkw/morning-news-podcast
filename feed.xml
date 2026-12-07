@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sun, 06 Dec 2026 07:23:01 -0800</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 07:24:34 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-07（星期一）</title>
+   <description>以色列艾森科特組新政府、美國政府關門危機、台股重挫兩千點、澳洲Woolworths資料外洩、輝達與聯準會週三大考</description>
+   <itunes:summary>以色列艾森科特組新政府、美國政府關門危機、台股重挫兩千點、澳洲Woolworths資料外洩、輝達與聯準會週三大考</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-07.mp3" length="6901776" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-07</guid>
+   <pubDate>Mon, 07 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:19:10</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-06（星期日）</title>
    <description>以色列擊斃哈瑪斯軍事首領、F-16疑友軍誤擊、美軍65年來首次處決、台灣12月高溫與東沙對峙、艾班尼斯確定連任參選、美股重挫與聯準會週、AI破解加密</description>

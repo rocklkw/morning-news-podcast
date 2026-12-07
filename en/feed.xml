@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sun, 06 Dec 2026 07:27:14 -0800</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 07:28:03 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Monday, Dec 7, 2026</title>
+   <description>Eisenkot forms a new Israeli government, Hormuz tensions, a looming US shutdown, Schumer to retire, and a big week for Nvidia and the Fed</description>
+   <itunes:summary>Eisenkot forms a new Israeli government, Hormuz tensions, a looming US shutdown, Schumer to retire, and a big week for Nvidia and the Fed</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-07.mp3" length="3263184" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-07</guid>
+   <pubDate>Mon, 07 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:09:03</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Sunday, Dec 6, 2026</title>
    <description>Israel kills Hamas military chief, tankers ablaze in Hormuz, Fort Hood shooter executed, shutdown fight over Iran war, Nvidia slide</description>

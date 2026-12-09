@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Tue, 08 Dec 2026 07:26:08 -0800</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 07:22:53 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-09（星期三）</title>
+   <description>利雅德遇襲、德國AfD首任邦總理、聯準會升息預期、台灣拒副署11法案、澳洲Woolworths網攻、特斯拉SpaceX取消合併、Google Gemini minis</description>
+   <itunes:summary>利雅德遇襲、德國AfD首任邦總理、聯準會升息預期、台灣拒副署11法案、澳洲Woolworths網攻、特斯拉SpaceX取消合併、Google Gemini minis</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-09.mp3" length="5951376" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-09</guid>
+   <pubDate>Wed, 09 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:16:31</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-08（星期二）</title>
    <description>荷莫茲海峽兩天時間表、美政府關門危機、台灣普發現金爭議、澳洲郵政資料外洩、美股等聯準會、特斯拉SpaceX合併破局</description>

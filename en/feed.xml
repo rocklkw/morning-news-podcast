@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Tue, 08 Dec 2026 07:24:00 -0800</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 07:25:34 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Wednesday, Dec 9, 2026</title>
+   <description>Shutdown showdown in Congress, Fed rate hike expected, Israel confidence vote, Houthi strike on Riyadh, Putin on Ukraine, AfD wins a German state</description>
+   <itunes:summary>Shutdown showdown in Congress, Fed rate hike expected, Israel confidence vote, Houthi strike on Riyadh, Putin on Ukraine, AfD wins a German state</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-09.mp3" length="3352608" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-09</guid>
+   <pubDate>Wed, 09 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:09:18</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Tuesday, Dec 8, 2026</title>
    <description>Shutdown deadline nears, Fed rate decision, Israel confidence vote, Hormuz tanker attack, AfD takes Saxony-Anhalt, and NASA Roman telescope images</description>

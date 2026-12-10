@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Wed, 09 Dec 2026 07:22:53 -0800</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 07:27:44 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-10（星期四）</title>
+   <description>聯準會升息、美國通膨3.7%、台灣修法擬廢非核家園、澳洲大規模網攻、博通AI營收大爆發</description>
+   <itunes:summary>聯準會升息、美國通膨3.7%、台灣修法擬廢非核家園、澳洲大規模網攻、博通AI營收大爆發</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-10.mp3" length="6953184" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-10</guid>
+   <pubDate>Thu, 10 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:19:18</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-09（星期三）</title>
    <description>利雅德遇襲、德國AfD首任邦總理、聯準會升息預期、台灣拒副署11法案、澳洲Woolworths網攻、特斯拉SpaceX取消合併、Google Gemini minis</description>

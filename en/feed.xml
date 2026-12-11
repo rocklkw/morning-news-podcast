@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Thu, 10 Dec 2026 07:46:27 -0800</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 07:31:31 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Friday, Dec 11, 2026</title>
+   <description>Eisenkot replaces Netanyahu as Israel PM, Senate races shutdown deadline, stocks tumble on inflation, deadly day in Ukraine</description>
+   <itunes:summary>Eisenkot replaces Netanyahu as Israel PM, Senate races shutdown deadline, stocks tumble on inflation, deadly day in Ukraine</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-11.mp3" length="3383568" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-11</guid>
+   <pubDate>Fri, 11 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:09:23</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Thursday, Dec 10, 2026</title>
    <description>Israel votes on Eisenkot government, shutdown deadline looms, Fed hikes rates, Nvidia filing, Houthi strike on Riyadh, Putin year-end presser</description>

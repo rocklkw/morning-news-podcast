@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Thu, 10 Dec 2026 07:27:44 -0800</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 07:23:03 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-11（星期五）</title>
+   <description>以色列換相、美國政府關門危機、台灣刪非核家園、澳洲網攻與年中預算、全球股災與AI科技</description>
+   <itunes:summary>以色列換相、美國政府關門危機、台灣刪非核家園、澳洲網攻與年中預算、全球股災與AI科技</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-11.mp3" length="6921504" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-11</guid>
+   <pubDate>Fri, 11 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:19:13</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-10（星期四）</title>
    <description>聯準會升息、美國通膨3.7%、台灣修法擬廢非核家園、澳洲大規模網攻、博通AI營收大爆發</description>

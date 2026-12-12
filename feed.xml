@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Fri, 11 Dec 2026 07:23:03 -0800</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 07:22:53 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-12（星期六）</title>
+   <description>俄烏節日停火、塞爾維亞炸藥廠爆炸、美政府避免停擺、台股黑色星期五、Woolworths網攻復原、OpenAI推GPT-6.3 Astra</description>
+   <itunes:summary>俄烏節日停火、塞爾維亞炸藥廠爆炸、美政府避免停擺、台股黑色星期五、Woolworths網攻復原、OpenAI推GPT-6.3 Astra</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-12.mp3" length="7144416" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-12</guid>
+   <pubDate>Sat, 12 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:19:50</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-11（星期五）</title>
    <description>以色列換相、美國政府關門危機、台灣刪非核家園、澳洲網攻與年中預算、全球股災與AI科技</description>

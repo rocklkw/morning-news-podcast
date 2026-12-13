@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sat, 12 Dec 2026 07:22:53 -0800</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 07:30:03 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-13（星期日）</title>
+   <description>塞爾維亞炸藥廠爆炸、荷莫茲油輪觸雷、美國避免政府關門與G20邁阿密峰會、台灣央行升息預期與選後驗票、澳洲Woolworths駭客風暴與維州選舉、OpenAI推出GPT-6.3 Astra</description>
+   <itunes:summary>塞爾維亞炸藥廠爆炸、荷莫茲油輪觸雷、美國避免政府關門與G20邁阿密峰會、台灣央行升息預期與選後驗票、澳洲Woolworths駭客風暴與維州選舉、OpenAI推出GPT-6.3 Astra</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-13.mp3" length="8174304" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-13</guid>
+   <pubDate>Sun, 13 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:22:42</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-12（星期六）</title>
    <description>俄烏節日停火、塞爾維亞炸藥廠爆炸、美政府避免停擺、台股黑色星期五、Woolworths網攻復原、OpenAI推GPT-6.3 Astra</description>

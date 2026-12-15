@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Mon, 14 Dec 2026 07:24:03 -0800</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 07:26:52 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-15（星期二）</title>
+   <description>G20邁阿密峰會、荷莫茲海峽觸雷、烏克蘭節慶停火、台灣選後與台股、澳洲網攻、AI晶片與科技</description>
+   <itunes:summary>G20邁阿密峰會、荷莫茲海峽觸雷、烏克蘭節慶停火、台灣選後與台股、澳洲網攻、AI晶片與科技</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-15.mp3" length="6651648" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-15</guid>
+   <pubDate>Tue, 15 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:18:28</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-14（星期一）</title>
    <description>G20邁阿密峰會與川習會、伊朗攻擊科威特、甘肅地震、台股重挫後與國防無人機採購、澳洲邦代一週年、美股反彈、Azure中斷</description>

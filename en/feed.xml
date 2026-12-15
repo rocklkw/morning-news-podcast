@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Mon, 14 Dec 2026 07:57:33 -0800</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 07:24:35 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Tuesday, Dec 15, 2026</title>
+   <description>G20 deals in Miami, holiday ceasefires in Ukraine, Hormuz tanker attacks, the Lisa Cook hearing, and a slide on Wall Street</description>
+   <itunes:summary>G20 deals in Miami, holiday ceasefires in Ukraine, Hormuz tanker attacks, the Lisa Cook hearing, and a slide on Wall Street</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-15.mp3" length="3192192" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-15</guid>
+   <pubDate>Tue, 15 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:08:52</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Monday, Dec 14, 2026</title>
    <description>G20 opens in Miami, Iran strikes Kuwait base, Congress final week, Lisa Cook hearing, Gansu earthquake, and a big week for markets</description>

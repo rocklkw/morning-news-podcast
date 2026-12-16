@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Tue, 15 Dec 2026 07:24:35 -0800</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 07:42:04 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Wednesday, Dec 16, 2026</title>
+   <description>Border Patrol agent charged in Alex Pretti killing, G20 wraps in Miami, record Russia-Ukraine prisoner swap, Sherrod Brown sworn in, and stocks slide</description>
+   <itunes:summary>Border Patrol agent charged in Alex Pretti killing, G20 wraps in Miami, record Russia-Ukraine prisoner swap, Sherrod Brown sworn in, and stocks slide</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-16.mp3" length="3544848" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-16</guid>
+   <pubDate>Wed, 16 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:09:50</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Tuesday, Dec 15, 2026</title>
    <description>G20 deals in Miami, holiday ceasefires in Ukraine, Hormuz tanker attacks, the Lisa Cook hearing, and a slide on Wall Street</description>

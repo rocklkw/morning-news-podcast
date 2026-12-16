@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Tue, 15 Dec 2026 07:26:52 -0800</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 07:29:52 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-16（星期三）</title>
+   <description>G20峰會落幕、烏俄最大換俘、台日簽經濟架構協議、澳洲網攻潮、美股重挫、Azure大當機</description>
+   <itunes:summary>G20峰會落幕、烏俄最大換俘、台日簽經濟架構協議、澳洲網攻潮、美股重挫、Azure大當機</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-16.mp3" length="6168816" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-16</guid>
+   <pubDate>Wed, 16 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:17:08</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-15（星期二）</title>
    <description>G20邁阿密峰會、荷莫茲海峽觸雷、烏克蘭節慶停火、台灣選後與台股、澳洲網攻、AI晶片與科技</description>

@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Wed, 16 Dec 2026 07:42:04 -0800</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 07:32:04 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Thursday, Dec 17, 2026</title>
+   <description>Trump vetoes the Epstein files bill, U.N. peacekeepers killed in Syria, Hormuz tanker attacks, a record Ukraine POW swap, a Wall Street rally, and Sara Duterte convicted</description>
+   <itunes:summary>Trump vetoes the Epstein files bill, U.N. peacekeepers killed in Syria, Hormuz tanker attacks, a record Ukraine POW swap, a Wall Street rally, and Sara Duterte convicted</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-17.mp3" length="3228048" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-17</guid>
+   <pubDate>Thu, 17 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:08:58</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Wednesday, Dec 16, 2026</title>
    <description>Border Patrol agent charged in Alex Pretti killing, G20 wraps in Miami, record Russia-Ukraine prisoner swap, Sherrod Brown sworn in, and stocks slide</description>

@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Wed, 16 Dec 2026 07:29:52 -0800</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 07:30:06 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-17（星期四）</title>
+   <description>艾普斯坦法案否決、以色列新政府、杜特蒂下台、台灣央行升息鬆綁房市、台股大漲、Woolworths 駭客、美股科技反彈</description>
+   <itunes:summary>艾普斯坦法案否決、以色列新政府、杜特蒂下台、台灣央行升息鬆綁房市、台股大漲、Woolworths 駭客、美股科技反彈</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-17.mp3" length="5464224" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-17</guid>
+   <pubDate>Thu, 17 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:15:10</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-16（星期三）</title>
    <description>G20峰會落幕、烏俄最大換俘、台日簽經濟架構協議、澳洲網攻潮、美股重挫、Azure大當機</description>

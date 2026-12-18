@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Thu, 17 Dec 2026 07:30:06 -0800</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 07:24:18 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-18（星期五）</title>
+   <description>美參眾院推翻川普否決艾普斯坦法案、菲副總統杜特蒂遭彈劾定罪、台灣央行升息半碼並鬆綁房市、澳洲反猶報告與超市資安危機、美股強彈與歐央升息、Anthropic 與 Google AI 新突破</description>
+   <itunes:summary>美參眾院推翻川普否決艾普斯坦法案、菲副總統杜特蒂遭彈劾定罪、台灣央行升息半碼並鬆綁房市、澳洲反猶報告與超市資安危機、美股強彈與歐央升息、Anthropic 與 Google AI 新突破</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-18.mp3" length="7160976" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-18</guid>
+   <pubDate>Fri, 18 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:19:53</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-17（星期四）</title>
    <description>艾普斯坦法案否決、以色列新政府、杜特蒂下台、台灣央行升息鬆綁房市、台股大漲、Woolworths 駭客、美股科技反彈</description>

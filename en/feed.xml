@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Fri, 18 Dec 2026 07:35:46 -0800</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 07:28:15 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Saturday, Dec 19, 2026</title>
+   <description>Trump-Lee summit &amp; Kim Jong Un talks, US blacklists 47 entities over AI chip smuggling, Luigi Mangione sentenced to 35+ years, Polymarket insider verdict, 1.4T farm bill, CDC measles update, Wall Street winning week, and Block 964M fine.</description>
+   <itunes:summary>Trump-Lee summit &amp; Kim Jong Un talks, US blacklists 47 entities over AI chip smuggling, Luigi Mangione sentenced to 35+ years, Polymarket insider verdict, 1.4T farm bill, CDC measles update, Wall Street winning week, and Block 964M fine.</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-19.mp3" length="3674448" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-19</guid>
+   <pubDate>Sat, 19 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:10:12</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Friday, Dec 18, 2026</title>
    <description>Congress overrides Trump Epstein files veto, Lutnick grilled on Nvidia chip smuggling, Fed warns of AI-driven inflation, record-low US population growth, Japan postwar defense buildup, Crimean Bridge strike, and Germany AfD ban review.</description>

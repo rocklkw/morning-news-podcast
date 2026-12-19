@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Fri, 18 Dec 2026 07:24:18 -0800</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 07:27:31 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-19（星期六）</title>
+   <description>美伊荷姆茲危機與日本戰後最大擴軍；曼吉奧內判刑35年；台灣普發1萬先動支案過關與冷氣團來襲；澳洲槍枝報告與零售業資安風暴；美股連三紅與日銀升息至1.5%；Google、OpenAI、Meta同日發新模型與輝達只租不賣新制</description>
+   <itunes:summary>美伊荷姆茲危機與日本戰後最大擴軍；曼吉奧內判刑35年；台灣普發1萬先動支案過關與冷氣團來襲；澳洲槍枝報告與零售業資安風暴；美股連三紅與日銀升息至1.5%；Google、OpenAI、Meta同日發新模型與輝達只租不賣新制</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-19.mp3" length="6788160" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-19</guid>
+   <pubDate>Sat, 19 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:18:51</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-18（星期五）</title>
    <description>美參眾院推翻川普否決艾普斯坦法案、菲副總統杜特蒂遭彈劾定罪、台灣央行升息半碼並鬆綁房市、澳洲反猶報告與超市資安危機、美股強彈與歐央升息、Anthropic 與 Google AI 新突破</description>

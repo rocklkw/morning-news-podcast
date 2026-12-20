@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sat, 19 Dec 2026 07:27:31 -0800</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 07:33:08 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-20（星期日）</title>
+   <description>法國七萬人耶誕前抗議、美參院否決1.15兆國防法案、台灣10企業入列美出口黑名單、澳洲內政部遭網攻與機師罷工、美股聚焦PCE與中美債市分歧、OpenAI攻克BSD猜想獲MIT驗證。</description>
+   <itunes:summary>法國七萬人耶誕前抗議、美參院否決1.15兆國防法案、台灣10企業入列美出口黑名單、澳洲內政部遭網攻與機師罷工、美股聚焦PCE與中美債市分歧、OpenAI攻克BSD猜想獲MIT驗證。</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-20.mp3" length="7679952" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-20</guid>
+   <pubDate>Sun, 20 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:21:19</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-19（星期六）</title>
    <description>美伊荷姆茲危機與日本戰後最大擴軍；曼吉奧內判刑35年；台灣普發1萬先動支案過關與冷氣團來襲；澳洲槍枝報告與零售業資安風暴；美股連三紅與日銀升息至1.5%；Google、OpenAI、Meta同日發新模型與輝達只租不賣新制</description>

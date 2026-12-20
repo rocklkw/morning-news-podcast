@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sun, 20 Dec 2026 07:29:35 -0800</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 07:35:15 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Sunday, Dec 20, 2026</title>
+   <description>Senate fails to advance NDAA after 65-year streak while clearing FISA 702, college sports, and health care bills; Christmas travel storm eyes eastern US; Ukraine strikes Crimean Bridge ahead of holiday ceasefires; Basra tanker drone attacks; protests in Tel Aviv and France.</description>
+   <itunes:summary>Senate fails to advance NDAA after 65-year streak while clearing FISA 702, college sports, and health care bills; Christmas travel storm eyes eastern US; Ukraine strikes Crimean Bridge ahead of holiday ceasefires; Basra tanker drone attacks; protests in Tel Aviv and France.</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-20.mp3" length="3646172" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-20</guid>
+   <pubDate>Sun, 20 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:10:07</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Saturday, Dec 19, 2026</title>
    <description>Trump-Lee summit &amp; Kim Jong Un talks, US blacklists 47 entities over AI chip smuggling, Luigi Mangione sentenced to 35+ years, Polymarket insider verdict, 1.4T farm bill, CDC measles update, Wall Street winning week, and Block 964M fine.</description>

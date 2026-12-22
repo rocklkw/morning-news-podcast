@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sun, 20 Dec 2026 07:33:08 -0800</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 13:27:59 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-23（星期三）</title>
+   <description>伊拉克無人機攻擊引發美伊緊張升溫、以色列新總理艾森科特首會川普；美國國會全票通過晶片出口管制法案、跨國風暴威脅耶誕旅遊；台股重挫853點、殺警案二審改判爭議；澳洲東南部野火與網路攻擊；美股結束四連漲晶片股領跌；Anthropic、OpenAI、Meta 推出新 AI 模型與功能。</description>
+   <itunes:summary>伊拉克無人機攻擊引發美伊緊張升溫、以色列新總理艾森科特首會川普；美國國會全票通過晶片出口管制法案、跨國風暴威脅耶誕旅遊；台股重挫853點、殺警案二審改判爭議；澳洲東南部野火與網路攻擊；美股結束四連漲晶片股領跌；Anthropic、OpenAI、Meta 推出新 AI 模型與功能。</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-23.mp3" length="5758128" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-23</guid>
+   <pubDate>Wed, 23 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:15:59</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-20（星期日）</title>
    <description>法國七萬人耶誕前抗議、美參院否決1.15兆國防法案、台灣10企業入列美出口黑名單、澳洲內政部遭網攻與機師罷工、美股聚焦PCE與中美債市分歧、OpenAI攻克BSD猜想獲MIT驗證。</description>

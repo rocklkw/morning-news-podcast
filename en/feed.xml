@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Tue, 22 Dec 2026 13:52:53 -0800</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 07:32:05 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Thursday, Dec 24, 2026</title>
+   <description>Russia launches massive barrage on Ukraine before Christmas ceasefire; China weighs broader rare earth curbs over US chip bill; Trump hosts Israels new PM Eisenkot on Iran and Syria; November PCE inflation at 3.8% YoY; SpaceX catches both Starship stages; METR flags Anthropic monitoring gaps; Clint Eastwood dies at 96.</description>
+   <itunes:summary>Russia launches massive barrage on Ukraine before Christmas ceasefire; China weighs broader rare earth curbs over US chip bill; Trump hosts Israels new PM Eisenkot on Iran and Syria; November PCE inflation at 3.8% YoY; SpaceX catches both Starship stages; METR flags Anthropic monitoring gaps; Clint Eastwood dies at 96.</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-24.mp3" length="3506256" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-24</guid>
+   <pubDate>Thu, 24 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:09:44</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Wednesday, Dec 23, 2026</title>
    <description>US-Iran tensions flare in Iraq and the Gulf, Israel&#x27;s new PM Eisenkot meets Trump, Congress sends a chip export control bill to the president, a cross-country storm threatens Christmas travel, Wall Street slips as chip stocks fall, and Anthropic, OpenAI and Meta roll out new AI models.</description>

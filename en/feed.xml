@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Wed, 23 Dec 2026 07:32:05 -0800</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 07:44:11 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Friday, Dec 25, 2026</title>
+   <description>Christmas Day edition: fragile 48-hour Ukraine holiday truce, historic UN caretaker appointment, six-month US-China trade truce extension, Pakistan and Peru tragedies, Trump signs farm bill, ISS emergency spacewalk, and the Christmas Eve supermoon.</description>
+   <itunes:summary>Christmas Day edition: fragile 48-hour Ukraine holiday truce, historic UN caretaker appointment, six-month US-China trade truce extension, Pakistan and Peru tragedies, Trump signs farm bill, ISS emergency spacewalk, and the Christmas Eve supermoon.</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-25.mp3" length="3476016" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-25</guid>
+   <pubDate>Fri, 25 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:09:39</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Thursday, Dec 24, 2026</title>
    <description>Russia launches massive barrage on Ukraine before Christmas ceasefire; China weighs broader rare earth curbs over US chip bill; Trump hosts Israels new PM Eisenkot on Iran and Syria; November PCE inflation at 3.8% YoY; SpaceX catches both Starship stages; METR flags Anthropic monitoring gaps; Clint Eastwood dies at 96.</description>

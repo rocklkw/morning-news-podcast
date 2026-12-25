@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Thu, 24 Dec 2026 07:33:47 -0800</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 07:25:49 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-26（星期六）</title>
+   <description>教宗與英王談 AI 與人性、俄烏停火互控違約、芬蘭擊落疑似俄飛彈；美國冬暴停電、台灣縣市長與正副議長就職、澳洲風暴野火與 Electrolux 資安；日本拍板 151.7 兆創新高預算、川普將簽晶片管制法案與輝達前沿模型計畫。</description>
+   <itunes:summary>教宗與英王談 AI 與人性、俄烏停火互控違約、芬蘭擊落疑似俄飛彈；美國冬暴停電、台灣縣市長與正副議長就職、澳洲風暴野火與 Electrolux 資安；日本拍板 151.7 兆創新高預算、川普將簽晶片管制法案與輝達前沿模型計畫。</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-26.mp3" length="5973984" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-26</guid>
+   <pubDate>Sat, 26 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:16:35</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-25（星期五）</title>
    <description>俄烏48小時聖誕停火生效但互控違約、聯合國65年來首設代理秘書長；川普簽署1.4兆美元農業法案、巨型風暴襲美；台股強彈768點站回3萬8、普發1萬時程敲定與首波寒流報到；澳洲MatchWorks網攻與濕冷聖誕；美中延長貿易休戰半年；OpenAI揭EIM-1員工事件、Anthropic揭51%研發由AI代理主導、伊朗無人機疑含輝達晶片。</description>

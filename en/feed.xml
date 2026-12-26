@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Fri, 25 Dec 2026 07:34:46 -0800</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 07:47:40 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Sunday, Dec 27, 2026</title>
+   <description>Kyiv strikes after Ukraine Christmas truce ends; Finland airspace probe; US holiday storm travel update; US warship spotted off Cuba; Gaza and Yemen violence; Congo Ebola tops 7,000 deaths; Ecuador and Peru El Nino landslides; Chad, Nigeria and South Sudan tragedies; Wall Street week wrap; Ukraine rescue robots and five years of James Webb.</description>
+   <itunes:summary>Kyiv strikes after Ukraine Christmas truce ends; Finland airspace probe; US holiday storm travel update; US warship spotted off Cuba; Gaza and Yemen violence; Congo Ebola tops 7,000 deaths; Ecuador and Peru El Nino landslides; Chad, Nigeria and South Sudan tragedies; Wall Street week wrap; Ukraine rescue robots and five years of James Webb.</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-27.mp3" length="3318768" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-27</guid>
+   <pubDate>Sun, 27 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:09:13</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Saturday, Dec 26, 2026</title>
    <description>US winter storms hit power and holiday flights; Trump to sign AI chip export curbs as China warns of countermeasures; Cuba and Iran tensions; Ukraine truce update; Kinshasa floods kill 115; Japan record budget; US flu surge; Pope Leo Christmas message; Voyager 1 returns science data.</description>

@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sat, 26 Dec 2026 07:47:40 -0800</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 07:25:03 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Monday, Dec 28, 2026</title>
+   <description>Russia strikes Ukraine after the Christmas truce, Israel kills a Hezbollah commander, US tankers near Cuba, an East Coast noreaster, and more</description>
+   <itunes:summary>Russia strikes Ukraine after the Christmas truce, Israel kills a Hezbollah commander, US tankers near Cuba, an East Coast noreaster, and more</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-28.mp3" length="3245904" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-28</guid>
+   <pubDate>Mon, 28 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:09:00</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Sunday, Dec 27, 2026</title>
    <description>Kyiv strikes after Ukraine Christmas truce ends; Finland airspace probe; US holiday storm travel update; US warship spotted off Cuba; Gaza and Yemen violence; Congo Ebola tops 7,000 deaths; Ecuador and Peru El Nino landslides; Chad, Nigeria and South Sudan tragedies; Wall Street week wrap; Ukraine rescue robots and five years of James Webb.</description>

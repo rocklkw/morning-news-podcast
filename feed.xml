@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sat, 26 Dec 2026 07:29:35 -0800</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 07:20:36 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2026-12-28（星期一）</title>
+   <description>俄烏停火戰火不斷、以色列擊斃真主黨軍事首腦、美軍古巴周邊集結、澎湖現疑中國水下載具、台灣對美出口34年首超中國、晶片股因出口管制重挫</description>
+   <itunes:summary>俄烏停火戰火不斷、以色列擊斃真主黨軍事首腦、美軍古巴周邊集結、澎湖現疑中國水下載具、台灣對美出口34年首超中國、晶片股因出口管制重挫</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-28.mp3" length="6104880" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-28</guid>
+   <pubDate>Mon, 28 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:16:57</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-27（星期日）</title>
    <description>俄烏聖誕停火結束基輔再遭飛彈空襲、芬蘭再傳俄機侵領空與剛果伊波拉逾七千死；美艦現身古巴外海、美國假期消費增逾5%但卡債逼近1.3兆；台灣食藥署啟動瘦瘦針42張藥證評估、林姿妙羈押禁見與從母姓6.5%創新高；澳洲昆士蘭氣旋警戒與Boxing Day拍賣；美股封關倒數聚焦聯準會紀要與晶片法案；WSJ揭北韓駭客用四大AI盜逾4億美元加密貨幣與自然期刊10萬筆AI假引用。</description>

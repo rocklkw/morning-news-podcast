@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sun, 27 Dec 2026 07:25:03 -0800</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 07:35:10 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Tuesday, Dec 29, 2026</title>
+   <description>US strikes Cuba and Havana cuts ties, a bomb cyclone hits the East Coast, Ukraine, Sheikh Hasina blocked at the border, Israel protests, AI chip law, and markets</description>
+   <itunes:summary>US strikes Cuba and Havana cuts ties, a bomb cyclone hits the East Coast, Ukraine, Sheikh Hasina blocked at the border, Israel protests, AI chip law, and markets</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-29.mp3" length="3480480" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-29</guid>
+   <pubDate>Tue, 29 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:09:40</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Monday, Dec 28, 2026</title>
    <description>Russia strikes Ukraine after the Christmas truce, Israel kills a Hezbollah commander, US tankers near Cuba, an East Coast noreaster, and more</description>

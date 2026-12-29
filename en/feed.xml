@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Mon, 28 Dec 2026 07:35:10 -0800</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 07:47:14 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Wednesday, Dec 30, 2026</title>
+   <description>US strikes on Cuba draw global criticism and a UN emergency meeting; Ukraine braces for missiles ahead of a POW swap; Hormuz tanker attacks; Taiwan pushes back on Trump; storms on both US coasts and a Hawaii wildfire.</description>
+   <itunes:summary>US strikes on Cuba draw global criticism and a UN emergency meeting; Ukraine braces for missiles ahead of a POW swap; Hormuz tanker attacks; Taiwan pushes back on Trump; storms on both US coasts and a Hawaii wildfire.</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-30.mp3" length="3176064" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-30</guid>
+   <pubDate>Wed, 30 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:08:49</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Tuesday, Dec 29, 2026</title>
    <description>US strikes Cuba and Havana cuts ties, a bomb cyclone hits the East Coast, Ukraine, Sheikh Hasina blocked at the border, Israel protests, AI chip law, and markets</description>

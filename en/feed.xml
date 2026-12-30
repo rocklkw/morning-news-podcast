@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Tue, 29 Dec 2026 07:47:14 -0800</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 07:28:45 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Wednesday, Dec 30, 2026 (Today&#x27;s Edition)</title>
+   <description>US strikes on Cuba fallout at the UN and in Congress, Russia-Ukraine prisoner swap before New Year truce, California mega-storm, Google Gemini 4 code theft, and markets.</description>
+   <itunes:summary>US strikes on Cuba fallout at the UN and in Congress, Russia-Ukraine prisoner swap before New Year truce, California mega-storm, Google Gemini 4 code theft, and markets.</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-30-b.mp3" length="3388320" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-30-b</guid>
+   <pubDate>Wed, 30 Dec 2026 07:30:00 -0800</pubDate>
+   <itunes:duration>00:09:24</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Wednesday, Dec 30, 2026</title>
    <description>US strikes on Cuba draw global criticism and a UN emergency meeting; Ukraine braces for missiles ahead of a POW swap; Hormuz tanker attacks; Taiwan pushes back on Trump; storms on both US coasts and a Hawaii wildfire.</description>

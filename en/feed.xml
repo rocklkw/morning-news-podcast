@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Wed, 30 Dec 2026 07:28:45 -0800</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 07:28:15 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Thursday, Dec 31, 2026</title>
+   <description>New Year&#x27;s Eve: Iran warns it is ready for war, Cuba standoff, Ukraine truce and prisoner swap, California storm postpones Rose Parade, Chinese car ban, markets, and the first fireworks of 2027.</description>
+   <itunes:summary>New Year&#x27;s Eve: Iran warns it is ready for war, Cuba standoff, Ukraine truce and prisoner swap, California storm postpones Rose Parade, Chinese car ban, markets, and the first fireworks of 2027.</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2026-12-31.mp3" length="3308112" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2026-12-31</guid>
+   <pubDate>Thu, 31 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:09:11</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Wednesday, Dec 30, 2026 (Today&#x27;s Edition)</title>
    <description>US strikes on Cuba fallout at the UN and in Congress, Russia-Ukraine prisoner swap before New Year truce, California mega-storm, Google Gemini 4 code theft, and markets.</description>

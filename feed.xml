@@ -14,14 +14,25 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Wed, 30 Dec 2026 14:06:43 -0800</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 07:23:53 -0800</lastBuildDate>
   <item>
-   <title>早晨新聞 2026-12-30（星期三｜今日最新）</title>
+   <title>早晨新聞 2026-12-31（星期四）</title>
+   <description>俄烏新年停火、南加州冬季風暴、豪豬法案生效、台股封關大漲近萬點、SpaceX蒸餾Claude風波</description>
+   <itunes:summary>俄烏新年停火、南加州冬季風暴、豪豬法案生效、台股封關大漲近萬點、SpaceX蒸餾Claude風波</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-31.mp3" length="6378192" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2026-12-31</guid>
+   <pubDate>Thu, 31 Dec 2026 07:15:00 -0800</pubDate>
+   <itunes:duration>00:17:43</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>早晨新聞 2026-12-30（星期三）</title>
    <description>美國空襲古巴後安理會譴責、俄軍停火前大舉空襲烏克蘭、加州冬季風暴、台灣F-16美國地面相撞、聯準會紀錄與Gemini程式碼遭竊</description>
    <itunes:summary>美國空襲古巴後安理會譴責、俄軍停火前大舉空襲烏克蘭、加州冬季風暴、台灣F-16美國地面相撞、聯準會紀錄與Gemini程式碼遭竊</itunes:summary>
    <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2026-12-30-b.mp3" length="5696352" type="audio/mpeg"/>
    <guid isPermaLink="false">morning-news-2026-12-30-b</guid>
-   <pubDate>Wed, 30 Dec 2026 14:06:43 -0800</pubDate>
+   <pubDate>Wed, 30 Dec 2026 07:15:00 -0800</pubDate>
    <itunes:duration>00:15:49</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>

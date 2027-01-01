@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Thu, 31 Dec 2026 07:23:53 -0800</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 07:24:51 -0800</lastBuildDate>
+  <item>
+   <title>早晨新聞 2027-01-01（星期五）</title>
+   <description>元旦特輯：古巴與伊朗局勢、南加暴雨玫瑰花車延期、賴總統元旦談話與台灣新制、澳洲新法上路、美股年終收低、AI資安警報</description>
+   <itunes:summary>元旦特輯：古巴與伊朗局勢、南加暴雨玫瑰花車延期、賴總統元旦談話與台灣新制、澳洲新法上路、美股年終收低、AI資安警報</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/episodes/2027-01-01.mp3" length="6606720" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-2027-01-01</guid>
+   <pubDate>Fri, 01 Jan 2027 07:15:00 -0800</pubDate>
+   <itunes:duration>00:18:21</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>早晨新聞 2026-12-31（星期四）</title>
    <description>俄烏新年停火、南加州冬季風暴、豪豬法案生效、台股封關大漲近萬點、SpaceX蒸餾Claude風波</description>

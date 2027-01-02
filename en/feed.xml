@@ -14,7 +14,18 @@
   <itunes:category text="News"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Fri, 01 Jan 2027 07:26:16 -0800</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 07:25:35 -0800</lastBuildDate>
+  <item>
+   <title>Morning News — Saturday, Jan 2, 2027</title>
+   <description>US and Israel resume strikes on Iran, Gulf oil threat, Ukraine truce ends, Democratic Congress, copper tariff, Rose Parade</description>
+   <itunes:summary>US and Israel resume strikes on Iran, Gulf oil threat, Ukraine truce ends, Democratic Congress, copper tariff, Rose Parade</itunes:summary>
+   <enclosure url="https://rocklkw.github.io/morning-news-podcast/en/episodes/2027-01-02.mp3" length="3126816" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-news-en-2027-01-02</guid>
+   <pubDate>Sat, 02 Jan 2027 07:15:00 -0800</pubDate>
+   <itunes:duration>00:08:41</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Morning News — Friday, Jan 1, 2027</title>
    <description>Happy New Year: world rings in 2027, Trump weighs Iran strikes, Cuba hints at dialogue, Russia-Ukraine truce, California storm delays Rose Parade, markets close out 2026</description>
